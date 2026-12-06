@@ -9,6 +9,8 @@ tags:
 - iOS
 ---
 
+> **2026.12 更新**：2026.12.02 美国 ONCD / NSA / CISA 发布[联合声明](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662453/joint-statement-from-oncd-nsa-and-cisa-on-recent-advances-in-cryptographic-and/)：美国 AI 公司已披露影响部分在用密码学安全性的新发现，要求加速迁移后量子密码。RSA、ECC（ECDSA / ECDH）等传统公私钥算法应视为不再长期安全，后量子迁移（ML-KEM / ML-DSA）需立即推进。
+
 数字签名可以解决数据安全里面的**完整性**，**身份认证**和**不可否认**三大特性，但是解决不了**机密性**问题。机密性需要通过对称密钥/公私钥解决，所以数字签名其实和加解密/密文/机密性这些在概念上非一个层次。
 签名的本质不在于加解密，而是加验签。
 数字签名，[定义](https://zh.wikipedia.org/wiki/%E6%95%B8%E4%BD%8D%E7%B0%BD%E7%AB%A0)上是**拿着私钥的一方，通过私钥 X 对消息 M 进行加密(加签)，生成签名 N，并把消息 M 和签名 N 一起给出去。拿着公钥的一方，用公钥 Y 对签名 N 进行解密(验签)生成 M’。用消息 M 和 M’ 做比较，如果相等，则数据没有被篡改。如果不想等，则数据不再安全**。
