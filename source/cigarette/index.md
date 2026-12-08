@@ -52,7 +52,6 @@ c. 期望尝试 SevenStars/Peace 等香烟
    b. 亚马逊日本（支持中文） https://www.amazon.co.jp/
    c. 友都八喜 Yodobashi https://www.yodobashi.com/
    d. 乐天商城 https://www.rakuten.co.jp/
-   e. 其他可网购平台均可
 1. 香烟(因通关有限额，以下价格为一口价)
    a. 七星 SevenStars 日税（480 rmb/条），日免（370 rmb/条）
    b. 和平 Peace 纸盒款（370 rmb/条），雪茄款（550 rmb/条），铁盒款（700 rmb/条）
